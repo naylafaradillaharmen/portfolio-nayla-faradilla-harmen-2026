@@ -930,13 +930,9 @@ export default function App() {
                         {tab === "screenshots" && (
                           <div className="space-y-3">
                             <div className="relative aspect-video bg-muted rounded-xl overflow-hidden">
-                              <img
-                                src={project.screenshots[ssIdx].url}
-                                alt={project.screenshots[ssIdx].alt}
-                                className="w-full h-full object-cover"
-                              />
-                              <div className="absolute bottom-3 left-3 bg-background/75 backdrop-blur-sm rounded-lg px-2.5 py-1 text-xs text-foreground">
-                                {project.screenshots[ssIdx].label}
+                              <div className="w-full h-full flex flex-col items-center justify-center bg-muted/50 border border-border border-dashed">
+                                <span className="text-muted-foreground font-medium">{project.screenshots[ssIdx].label}</span>
+                                <span className="text-xs text-muted-foreground/60 mt-1">(Image Coming Soon)</span>
                               </div>
                               {project.screenshots.length > 1 && (
                                 <>
@@ -974,11 +970,9 @@ export default function App() {
                                         : "border-transparent opacity-40 hover:opacity-65"
                                     }`}
                                   >
-                                    <img
-                                      src={ss.url}
-                                      alt={ss.label}
-                                      className="w-full h-full object-cover"
-                                    />
+                                    <div className="w-full h-full flex items-center justify-center bg-muted/50 border border-border border-dashed">
+                                      <span className="text-[10px] text-muted-foreground font-medium px-2 text-center leading-tight">{ss.label}</span>
+                                    </div>
                                   </button>
                                 ))}
                               </div>
