@@ -19,7 +19,7 @@ const profile = {
   location: "Indonesia",
   email: "nayy.frh@gmail.com",
   github: "https://github.com/naylafaradillaharmen",
-  linkedin: "https://www.linkedin.com/in/nayla-faradilla-harmen-03b366371",
+  linkedin: "https://www.linkedin.com/in/nayla-faradilla-harmen",
   phone: "https://wa.me/62895612553220",
   phoneDisplay: "+62 895-6125-53220",
   instagram: "https://instagram.com/naylfrxll",
@@ -81,10 +81,13 @@ const projects = [
         alt: "Main dashboard with productivity features",
       },
     ],
-    github: "#",
+    github: [
+      { label: "GitHub (Laravel)", url: "https://github.com/naylafaradillaharmen/astro-secure-laravel.git" },
+      { label: "GitHub (Flutter)", url: "https://github.com/phafizah077-hash/flutter-astro-secure" }
+    ],
     apk: null,
     website: null,
-    demo: "#",
+    demo: null,
     featured: true,
   },
   {
@@ -108,7 +111,7 @@ const projects = [
         alt: "App home screen",
       },
     ],
-    github: "#",
+    github: "https://github.com/naylafaradillaharmen/learnify.git",
     apk: null,
     website: null,
     demo: null,
@@ -135,7 +138,7 @@ const projects = [
         alt: "Dashboard monitoring view",
       },
     ],
-    github: "#",
+    github: "https://github.com/naylafaradillaharmen/underwater-drone-monitor.git",
     apk: null,
     website: null,
     demo: null,
@@ -162,7 +165,7 @@ const projects = [
         alt: "Platform preview",
       },
     ],
-    github: "#",
+    github: "https://github.com/naylafaradillaharmen/qurban-management-system.git",
     apk: null,
     website: null,
     demo: null,
@@ -189,7 +192,10 @@ const projects = [
         alt: "Ticketing dashboard",
       },
     ],
-    github: "#",
+    github: [
+      { label: "GitHub (Laravel)", url: "https://github.com/naylafaradillaharmen/ticketing-laravel.git" },
+      { label: "GitHub (Flutter)", url: "https://github.com/naylafaradillaharmen/ticketingFlutter" }
+    ],
     apk: null,
     website: null,
     demo: null,
@@ -216,7 +222,7 @@ const projects = [
         alt: "Application preview",
       },
     ],
-    github: "#",
+    github: "https://github.com/naylafaradillaharmen/public-complaint-management-system.git",
     apk: null,
     website: null,
     demo: null,
@@ -239,11 +245,11 @@ const projects = [
     screenshots: [
       {
         label: "Website",
-        url: "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=720&h=480&fit=crop&auto=format",
+        url: "/echoes.png",
         alt: "Website hero section",
       },
     ],
-    github: "#",
+    github: "https://github.com/naylafaradillaharmen/echoes-of-palestine.git",
     apk: null,
     website: null,
     demo: null,
@@ -870,13 +876,24 @@ export default function App() {
 
                             <div className="flex flex-wrap gap-4 pt-1">
                               {project.github && (
-                                <a
-                                  href={project.github}
-                                  className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
-                                >
-                                  <Github size={14} />
-                                  GitHub
-                                </a>
+                                Array.isArray(project.github) ? project.github.map((repo, idx) => (
+                                  <a
+                                    key={idx}
+                                    href={repo.url}
+                                    className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
+                                  >
+                                    <Github size={14} />
+                                    {repo.label}
+                                  </a>
+                                )) : (
+                                  <a
+                                    href={project.github as string}
+                                    className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
+                                  >
+                                    <Github size={14} />
+                                    GitHub
+                                  </a>
+                                )
                               )}
                               {project.apk && (
                                 <a
@@ -896,15 +913,7 @@ export default function App() {
                                   Website
                                 </a>
                               )}
-                              {project.demo && (
-                                <a
-                                  href={project.demo}
-                                  className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
-                                >
-                                  <ExternalLink size={14} />
-                                  Live Demo
-                                </a>
-                              )}
+
                             </div>
                           </div>
                         )}
