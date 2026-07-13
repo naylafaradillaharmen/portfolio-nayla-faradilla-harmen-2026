@@ -24,7 +24,7 @@ const profile = {
   phoneDisplay: "+62 895-6125-53220",
   instagram: "https://instagram.com/naylfrxll",
   instagramDisplay: "@naylfrxll",
-  cvUrl: "/cv-nayla-faradilla-harmen.pdf",
+  cvUrl: "./cv-nayla-faradilla-harmen.pdf",
 };
 
 const skillGroups = [
@@ -245,7 +245,7 @@ const projects = [
     screenshots: [
       {
         label: "Website",
-        url: "/echoes.png",
+        url: "./echoes.png",
         alt: "Website hero section",
       },
     ],
