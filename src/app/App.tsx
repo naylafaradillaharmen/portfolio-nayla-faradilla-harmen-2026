@@ -276,49 +276,49 @@ const experiences = [
   {
     title: "Astro Secure",
     subtitle: "Flutter + Laravel",
-    period: "2024",
+    period: "2026",
     description:
       "Developed a full-stack mobile application for parental monitoring with token-based authentication using Laravel Sanctum and REST API integration.",
   },
   {
     title: "Learnify",
     subtitle: "Laravel Livewire",
-    period: "2024",
+    period: "2025",
     description:
       "Built an end-to-end online learning platform designed for UTBK preparation, fully developed using Laravel Livewire.",
   },
   {
     title: "Underwater Drone Dashboard",
     subtitle: "Firebase + IoT",
-    period: "2024",
+    period: "2026",
     description:
       "Developed a real-time water quality monitoring dashboard integrated directly with an Arduino-based underwater drone.",
   },
   {
     title: "Qurban App",
     subtitle: "Laravel + AI + API",
-    period: "2024",
+    period: "2026",
     description:
       "Created a digital Qurban management platform featuring QR Code integration and automated WhatsApp notifications via Fonte.",
   },
   {
     title: "Ticketing System",
     subtitle: "Laravel + Payments",
-    period: "2024",
+    period: "2026",
     description:
       "Developed a comprehensive ticket sales system with multi-payment integration (QRIS, transfers) and automated thermal printing support.",
   },
   {
     title: "Pengaduan Masyarakat",
     subtitle: "Laravel",
-    period: "2024",
+    period: "2025",
     description:
       "Built a web-based public complaint application streamlining citizen reports with secure administrative workflows.",
   },
   {
     title: "Echoes of Palestine",
     subtitle: "Web Development",
-    period: "2024",
+    period: "2025",
     description:
       "Designed and developed a fully responsive informational and educational awareness website.",
   },
