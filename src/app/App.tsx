@@ -72,13 +72,13 @@ const projects = [
     screenshots: [
       {
         label: "Landing Page",
-        url: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=720&h=480&fit=crop&auto=format",
+        url: "/astro-secure.png",
         alt: "Landing page screenshot showing app overview",
       },
       {
-        label: "Dashboard",
-        url: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=720&h=480&fit=crop&auto=format",
-        alt: "Main dashboard with productivity features",
+        label: "Mobile App",
+        url: "/astro-mobile.png",
+        alt: "Astro Secure Mobile App",
       },
     ],
     github: [
@@ -106,9 +106,14 @@ const projects = [
     ],
     screenshots: [
       {
-        label: "Home",
-        url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=720&h=480&fit=crop&auto=format",
-        alt: "App home screen",
+        label: "Landing Page",
+        url: "/learnify-landing.png",
+        alt: "Learnify Landing Page",
+      },
+      {
+        label: "Dashboard",
+        url: "/learnify-dashboard.png",
+        alt: "Learnify Dashboard",
       },
     ],
     github: "https://github.com/naylafaradillaharmen/learnify.git",
@@ -134,7 +139,7 @@ const projects = [
     screenshots: [
       {
         label: "Dashboard",
-        url: "https://images.unsplash.com/photo-1518464673628-98448ebfcdab?w=720&h=480&fit=crop&auto=format",
+        url: "/aquasense.png",
         alt: "Dashboard monitoring view",
       },
     ],
@@ -187,9 +192,14 @@ const projects = [
     ],
     screenshots: [
       {
-        label: "Ticketing UI",
-        url: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=720&h=480&fit=crop&auto=format",
-        alt: "Ticketing dashboard",
+        label: "Ticket Selection",
+        url: "/ticketing-home.png",
+        alt: "Ticket Selection Screen",
+      },
+      {
+        label: "Payment Method",
+        url: "/ticketing-payment.png",
+        alt: "Payment Method Screen",
       },
     ],
     github: [
@@ -218,8 +228,13 @@ const projects = [
     screenshots: [
       {
         label: "Landing",
-        url: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=720&h=480&fit=crop&auto=format",
+        url: "/lapor.png",
         alt: "Application preview",
+      },
+      {
+        label: "Form Pengaduan",
+        url: "/lapor-form.png",
+        alt: "Form Pengaduan",
       },
     ],
     github: "https://github.com/naylafaradillaharmen/public-complaint-management-system.git",
@@ -245,7 +260,7 @@ const projects = [
     screenshots: [
       {
         label: "Website",
-        url: "./echoes.png",
+        url: "/echoes.png",
         alt: "Website hero section",
       },
     ],
