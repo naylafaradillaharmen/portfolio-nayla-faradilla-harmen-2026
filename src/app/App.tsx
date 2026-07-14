@@ -77,7 +77,7 @@ const projects = [
       },
       {
         label: "Mobile App",
-        url: "/astro-mobile.png",
+        url: "/astro-mobile.jpeg",
         alt: "Astro Secure Mobile App",
       },
     ],
@@ -394,7 +394,7 @@ function TechBadge({ label }: { label: string }) {
 export default function App() {
   const [activeSection, setActiveSection] = useState("about");
   const [menuOpen, setMenuOpen] = useState(false);
-  const [expandedProject, setExpandedProject] = useState<number | null>(1);
+  const [expandedProjects, setExpandedProjects] = useState<number[]>([1]);
   const [tabs, setTabs] = useState<Record<number, string>>({});
   const [screenshots, setScreenshots] = useState<Record<number, number>>({});
   const [scrolled, setScrolled] = useState(false);
@@ -782,7 +782,7 @@ export default function App() {
           <SectionHeader title="Projects" subtitle="My recent works" />
           <div className="mt-10 space-y-4">
             {(showAllProjects ? projects : projects.slice(0, 3)).map((project) => {
-              const isOpen = expandedProject === project.id;
+              const isOpen = expandedProjects.includes(project.id);
               const tab = getTab(project.id);
               const ssIdx = getSS(project.id);
 
@@ -797,8 +797,13 @@ export default function App() {
                 >
                   {/* Project header row */}
                   <button
+                    type="button"
                     className="w-full flex items-center justify-between p-5 md:p-6 text-left hover:bg-white/[0.02] transition-colors"
-                    onClick={() => setExpandedProject(isOpen ? null : project.id)}
+                    onClick={() => {
+                      setExpandedProjects((prev) =>
+                        isOpen ? prev.filter((id) => id !== project.id) : [...prev, project.id]
+                      );
+                    }}
                   >
                     <div className="flex items-start gap-3">
                       {project.featured && (
@@ -953,11 +958,13 @@ export default function App() {
                         {/* Screenshots */}
                         {tab === "screenshots" && (
                           <div className="space-y-3">
-                            <div className="relative aspect-video bg-muted rounded-xl overflow-hidden">
-                              <div className="w-full h-full flex flex-col items-center justify-center bg-muted/50 border border-border border-dashed">
-                                <span className="text-muted-foreground font-medium">{project.screenshots[ssIdx].label}</span>
-                                <span className="text-xs text-muted-foreground/60 mt-1">(Image Coming Soon)</span>
-                              </div>
+                            <div className="relative bg-black/5 dark:bg-white/5 rounded-xl overflow-hidden flex items-center justify-center">
+                              <img
+                                src={project.screenshots[ssIdx].url}
+                                alt={project.screenshots[ssIdx].alt}
+                                className="w-full h-auto max-h-[500px] object-contain"
+                              />
+
                               {project.screenshots.length > 1 && (
                                 <>
                                   <button
